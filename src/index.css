@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+  --font-mono: "Avenir Next Condensed", "Arial Narrow", sans-serif;
+  --font-number: "Avenir Next Condensed", "Arial Narrow", sans-serif;
+  --font-display: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+
+  --color-ink: #17313B;
+  --color-ink-muted: #5A6E74;
+  --color-ink-subtle: #94A4A8;
+  --color-jade: #2F6B5F;
+  --color-jade-hover: #3D8274;
+  --color-jade-light: #E8F2F3;
+  --color-primary: #2F6B5F;
+  --color-primary-hover: #3D8274;
+  --color-primary-light: #E8F2F3;
+  --color-coral: #F06A4B;
+  --color-coral-hover: #D85A3D;
+  --color-coral-light: #FFF0EA;
+  --color-amber: #E9A23B;
+  --color-amber-light: #FDF5E6;
+  --color-canvas: #F8F7F0;
+  --color-canvas-light: #F5F5F0;
+  --color-surface: #FFFFFF;
+  --color-surface-elevated: #FAF8F5;
+  --color-hairline: #E5E3DA;
+
+  --shadow-card: 0 1px 2px rgba(23, 49, 59, 0.04);
+  --shadow-float: 0 4px 12px rgba(47, 107, 95, 0.24);
+  --shadow-modal: 0 8px 24px rgba(23, 49, 59, 0.08);
+
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+}
+
+.government-app {
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Inter", sans-serif;
+  --font-display: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+  --font-mono: "JetBrains Mono", "Avenir Next Condensed", monospace;
+  --font-number: "Avenir Next Condensed", "Arial Narrow", sans-serif;
+  --color-canvas: #1F4A3A;
+  --color-canvas-light: #2A5A4A;
+  --color-surface: #F5F0EB;
+  --color-surface-elevated: #FAF8F5;
+  --color-hairline: #2A5A4A;
+  --color-ink: #F5F0EB;
+  --color-ink-muted: #B0A89E;
+  --color-ink-subtle: #8A8278;
+  --color-primary: #E6C79C;
+  --color-primary-hover: #D4B88E;
+  --color-primary-light: #4A3D2E;
+  --color-jade: #E6C79C;
+  --color-jade-hover: #D4B88E;
+  --color-jade-light: #4A3D2E;
+  --color-coral: #C75A45;
+  --color-coral-hover: #AD4938;
+  --color-coral-light: #4A2E2A;
+  --color-amber: #C9963C;
+  --color-amber-light: #3A352A;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.government-app .bg-surface,
+.government-app [class*="bg-surface"],
+.government-app .bg-surface-elevated,
+.government-app [class*="bg-surface-elevated"] {
+  --color-ink: #1F2E28;
+  --color-ink-muted: #6A6A5E;
+  --color-ink-subtle: #A49E94;
+  --color-hairline: #D9D0C8;
+}
+
+.government-app aside .bg-primary {
+  --color-ink: #1F2E28;
+}
+
+.government-app .text-3xs { font-size: 0.625rem; line-height: 0.875rem; }
+.government-app .font-display { font-family: var(--font-display); }
+.government-app .font-number { font-family: var(--font-number); }
+.government-app ::-webkit-scrollbar { width: 6px; height: 6px; }
+.government-app ::-webkit-scrollbar-track { background: var(--color-canvas); }
+.government-app ::-webkit-scrollbar-thumb { background: var(--color-hairline); border-radius: 4px; }
+.government-app ::-webkit-scrollbar-thumb:hover { background: var(--color-primary); }
+
+.government-loading {
+  align-items: center;
+  background: #1F4A3A;
+  color: #B0A89E;
+  display: flex;
+  font-family: "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: 14px;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Custom scrollbars inside the mobile view */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.3);
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.5);
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes scale-up {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.25s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scale-up {
+  animation: scale-up 0.2s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}

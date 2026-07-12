@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "2.0",
+  "asOf": "2026-07-12",
+  "target": {
+    "repository": "https://github.com/berayangsl/linkhood",
+    "branch": "main",
+    "purpose": "hackathon submission repository prepared from PR #6 with final ToG frontend, pending final ToC frontend sync",
+    "currentIntegrationCommit": "1b8110e17adfea62f70d849274747b487e01e1c0",
+    "finalFrontendSync": "toc_pending_tog_complete"
+  },
+  "upstreamAudit": {
+    "checkedAt": "2026-07-12T10:38:00+08:00",
+    "tocMain": "6e5bf2bcd8432e0c895822d9b7a421301c0ce2ec",
+    "togMain": "e2ea5a233e856fd478197b2bd79a5ef644195894",
+    "note": "ToG final frontend is synced exactly; recheck and sync ToC main before final submission."
+  },
+  "sources": {
+    "toc": {
+      "repository": "https://github.com/Beatrice-orb/TOC-Linkhood",
+      "branch": "main",
+      "commit": "6e5bf2bcd8432e0c895822d9b7a421301c0ce2ec",
+      "role": "native resident frontend and integration target",
+      "preserve": [
+        "original Portal",
+        "existing resident pages and internal modes",
+        "existing navigation and page interactions"
+      ]
+    },
+    "tog": {
+      "repository": "https://github.com/Beatrice-orb/TOG-Linkhood",
+      "branch": "main",
+      "commit": "e2ea5a233e856fd478197b2bd79a5ef644195894",
+      "tree": "9f4a6f3240a2ea3b4f81a9e6ab181ab02f0628dd",
+      "role": "complete community desktop dashboard upstream",
+      "sourceStrategy": "read-only vendor snapshot",
+      "runtimeIntegration": "iframe-isolated",
+      "prefix": "vendor/tog-linkhood",
+      "localEditsAllowed": false
+    }
+  },
+  "agent": {
+    "role": "resident community life assistant",
+    "capabilities": [
+      "search published community services and activities",
+      "understand and filter by non-sensitive resident constraints",
+      "compose grounded two-turn recommendations",
+      "route to allowlisted simulated department phone at the end of the second answer",
+      "emit aggregate-safe need insight tags"
+    ],
+    "excludedCapabilities": [
+      "create message",
+      "create ticket",
+      "create anonymous demand signal",
+      "bridge a conversation to the ToG message board",
+      "promise acceptance or staff follow-up"
+    ]
+  },
+  "needInsights": {
+    "purpose": "aggregate dashboard topics and trends only",
+    "allowedFields": [
+      "domain",
+      "goalTags",
+      "constraintTags",
+      "knowledgeCoverage",
+      "matchedSupplyIds",
+      "turnCount",
+      "isDemo"
+    ],
+    "forbiddenFields": [
+      "resident raw text",
+      "assistant raw text",
+      "name",
+      "phone",
+      "exact address",
+      "resident id",
+      "profile id",
+      "cross-session identifier",
+      "sensitive inference"
+    ],
+    "messageBoardBridge": false
+  },
+  "boundaries": {
+    "singlePageSurfaceSwitch": "small resident/community switch",
+    "defaultSurface": "resident",
+    "showLegacyFiveSurfaceLaunchpad": false,
+    "preserveOriginalTocPortal": true,
+    "preserveCompleteTogUi": true,
+    "isolateTogWithIframe": true,
+    "askResidentToSubmit": false,
+    "showResidentRecordSuccess": false,
+    "showResidentAcceptanceStatus": false,
+    "writeResidentConversationToMessageBoard": false,
+    "retainTogMobileSurface": false
+  }
+}
