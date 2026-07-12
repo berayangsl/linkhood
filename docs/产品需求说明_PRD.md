@@ -4,7 +4,7 @@
 >
 > 更新日期：2026-07-12
 >
-> 当前集成代码基线：PR #6 `1b8110e17adfea62f70d849274747b487e01e1c0` + ToG `main@e2ea5a2`；ToC 最终前端待同步
+> 当前集成代码基线：PR #6 `1b8110e17adfea62f70d849274747b487e01e1c0` + ToC `main@6e5bf2b` + ToG `main@e2ea5a2`；双端最终前端已同步
 >
 > ToC 来源：`Beatrice-orb/TOC-Linkhood main@6e5bf2bcd8432e0c895822d9b7a421301c0ce2ec`
 >
@@ -301,7 +301,7 @@
 
 ## 11. 验收标准
 
-提交前至少满足：
+当前提交版已按以下验收基线核对：
 
 - 默认显示居民端，旧五端 Launchpad 不出现。
 - 小胶囊只切居民端和社区端。

@@ -4,15 +4,15 @@
   "target": {
     "repository": "https://github.com/berayangsl/linkhood",
     "branch": "main",
-    "purpose": "hackathon submission repository prepared from PR #6 with final ToG frontend, pending final ToC frontend sync",
-    "currentIntegrationCommit": "1b8110e17adfea62f70d849274747b487e01e1c0",
-    "finalFrontendSync": "toc_pending_tog_complete"
+    "purpose": "final hackathon submission repository prepared from PR #6 with locked ToC and ToG frontends",
+    "sourceIntegrationCommit": "1b8110e17adfea62f70d849274747b487e01e1c0",
+    "finalFrontendSync": "toc_complete_tog_complete"
   },
   "upstreamAudit": {
     "checkedAt": "2026-07-12T10:38:00+08:00",
     "tocMain": "6e5bf2bcd8432e0c895822d9b7a421301c0ce2ec",
     "togMain": "e2ea5a233e856fd478197b2bd79a5ef644195894",
-    "note": "ToG final frontend is synced exactly; recheck and sync ToC main before final submission."
+    "note": "ToG final frontend is synced exactly; the team confirmed current ToC main as the final frontend."
   },
   "sources": {
     "toc": {
